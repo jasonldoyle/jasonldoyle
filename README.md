@@ -1,45 +1,21 @@
-## Hi there 👋
+### Jason Liu Doyle
 
-<h3 align="center">
-Driven data analyst building a strong foundation in Data Analysis, Statistical modeling, Data Visualization and Machine Learning.
+Senior Data Analyst in Dublin · MSc in Business Analytics & AI for Management (Trinity College Dublin).
+
+I build lightweight, practical software around data reliability and Irish housing analytics.
+
 ---
 
-Check out some of my recent projects in the Pinned below ⤵️</h4>
+#### Currently Building
 
-<h3>💼 Some of the tools that I use daily</h3>
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=Python&logoColor=white" />
-  <img alt="SQl" src="https://img.shields.io/badge/SQl-8A2BE2?style=flat-square" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white" />
-  <img alt="Excel" src="https://img.shields.io/badge/Excel-Green?style=flat-square" />
-  <img alt="Pandas" src="https://img.shields.io/badge/-pandas-f7df1c?style=flat-square&logo=pandas&logoColor=black" />
-  <img alt="Scikit-Learn" src="https://img.shields.io/badge/-scikitlearn-7953b3?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img alt="Matplotlib" src="https://img.shields.io/badge/-Matplotlib-be3d19?style=flat-square&logo=Matplotlib&logoColor=white" />
-  <img alt="Numpy" src="https://img.shields.io/badge/-numpy-007ACC?style=flat-square&logo=numpy&logoColor=white" />
-  <img alt="Github" src="https://img.shields.io/badge/-Github-f7df1c?style=flat-square&logo=Github&logoColor=black" />
-  <img alt="Tableau" src="https://img.shields.io/badge/-tableau-45b8d8?style=flat-square&logo=tableau&logoColor=white" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/-jupyter-DD0031?style=flat-square&logo=jupyter&logoColor=white" />
-  <img alt="Collab" src="https://img.shields.io/badge/-googlecolab-be3d19?style=flat-square&logo=googlecolab&logoColor=white" />
-  <img alt="Agile" src="https://img.shields.io/badge/Agile-blue?style=flat-square" />
+- **[FeedClock](https://feedclock.dev)** — Metadata-only monitoring for scheduled partner CSV, SFTP, and EDI imports. Catches missed schedules, stale vendor files, and sudden row-count drops before they silently break downstream systems. Files never leave your server.
+  - [GitHub Marketplace Action](https://github.com/marketplace/actions/feedclock-supplier-delivery-check) · [npm `feedclock-ping`](https://www.npmjs.com/package/feedclock-ping) · [PyPI `feedclock-ping`](https://pypi.org/project/feedclock-ping/) · [Browser-Local CSV Diff](https://feedclock.dev/tools/csv-diff)
+- **[PricedOut.ie](https://pricedout.ie)** — Interactive Irish housing affordability and commute explorer combining Budget 2027 take-home pay, CSO sale medians, RTB rents, and TFI public transport timetables across 308 Irish areas.
 
+---
 
+#### Stack
+`TypeScript` · `Python` · `SQL` · `Cloudflare Workers & D1` · `Next.js` · `FastAPI` · `Playwright`
 
-
-</p>
-
-## A bit about me
-- 🎓 Current stage grade of 85% (First) in Software Development..
-  
-- 🎓 Graduated with a 2:1 in Data Analytics for Business.
-  
-- 💡 Passionate about Statistics and Machine Learning.
-  
-- 📊 Experienced in using tools like Excel, SQL, Python, and Tableau to analyze and interpret large datasets.
-
-- 🌱 Actively working on personal projects that apply data analysis to solve real-world business problems.
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jasonldoyle&theme=dark&ring=fb4362&file=fb4362&currStreakNum=fb4362&currStreakLabel=fb4362&hide_border=true)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jasonldoyle)](https://github.com/jasonldoyle/github-readme-stats)
-
-[![Jason's GitHub stats](https://github-readme-stats.vercel.app/api?username=jasonldoyle)](https://github.com/jasonldoyle/github-readme-stats)
+#### Elsewhere
+[LinkedIn](https://www.linkedin.com/in/jasondoyle245) · [Dev.to](https://dev.to/jason_liu_doyle) · [Hashnode](https://jliudoyle.hashnode.dev)
